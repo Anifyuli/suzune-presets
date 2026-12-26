@@ -1,0 +1,195 @@
+Written by check.py; Suzune searches this list.
+
+- [ASUS TUF Gaming A15 FA507NV Balanced](./ASUS/ASUS%20TUF%20Gaming%20A15%20FA507NV/ASUS%20TUF%20Gaming%20A15%20FA507NV%20Balanced.txt) by 1043:14b3
+- [ASUS TUF Gaming A15 FA507NV Detailed](./ASUS/ASUS%20TUF%20Gaming%20A15%20FA507NV/ASUS%20TUF%20Gaming%20A15%20FA507NV%20Detailed.txt) by 1043:14b3
+- [ASUS TUF Gaming A15 FA507NV Warm](./ASUS/ASUS%20TUF%20Gaming%20A15%20FA507NV/ASUS%20TUF%20Gaming%20A15%20FA507NV%20Warm.txt) by 1043:14b3
+- [ASUS TUF Gaming A16 FA607PV Balanced](./ASUS/ASUS%20TUF%20Gaming%20A16%20FA607PV/ASUS%20TUF%20Gaming%20A16%20FA607PV%20Balanced.txt) by 1043:1c93
+- [ASUS TUF Gaming A16 FA607PV Detailed](./ASUS/ASUS%20TUF%20Gaming%20A16%20FA607PV/ASUS%20TUF%20Gaming%20A16%20FA607PV%20Detailed.txt) by 1043:1c93
+- [ASUS TUF Gaming A16 FA607PV Warm](./ASUS/ASUS%20TUF%20Gaming%20A16%20FA607PV/ASUS%20TUF%20Gaming%20A16%20FA607PV%20Warm.txt) by 1043:1c93
+- [ASUS Vivobook Pro 15 M6500QC Balanced](./ASUS/ASUS%20Vivobook%20Pro%2015%20M6500QC/ASUS%20Vivobook%20Pro%2015%20M6500QC%20Balanced.txt) by 1043:11d3
+- [ASUS Vivobook Pro 15 M6500QC Detailed](./ASUS/ASUS%20Vivobook%20Pro%2015%20M6500QC/ASUS%20Vivobook%20Pro%2015%20M6500QC%20Detailed.txt) by 1043:11d3
+- [ASUS Vivobook Pro 15 M6500QC Warm](./ASUS/ASUS%20Vivobook%20Pro%2015%20M6500QC/ASUS%20Vivobook%20Pro%2015%20M6500QC%20Warm.txt) by 1043:11d3
+- [ASUS Vivobook Pro 15 N6506MJ Balanced](./ASUS/ASUS%20Vivobook%20Pro%2015%20N6506MJ/ASUS%20Vivobook%20Pro%2015%20N6506MJ%20Balanced.txt) by 1043:1d43
+- [ASUS Vivobook Pro 15 N6506MJ Detailed](./ASUS/ASUS%20Vivobook%20Pro%2015%20N6506MJ/ASUS%20Vivobook%20Pro%2015%20N6506MJ%20Detailed.txt) by 1043:1d43
+- [ASUS Vivobook Pro 15 N6506MJ Warm](./ASUS/ASUS%20Vivobook%20Pro%2015%20N6506MJ/ASUS%20Vivobook%20Pro%2015%20N6506MJ%20Warm.txt) by 1043:1d43
+- [ASUS Zenbook 14 OLED UM3402YAR Balanced](./ASUS/ASUS%20Zenbook%2014%20OLED%20UM3402YAR/ASUS%20Zenbook%2014%20OLED%20UM3402YAR%20Balanced.txt) by 1043:1683
+- [ASUS Zenbook 14 OLED UM3402YAR Detailed](./ASUS/ASUS%20Zenbook%2014%20OLED%20UM3402YAR/ASUS%20Zenbook%2014%20OLED%20UM3402YAR%20Detailed.txt) by 1043:1683
+- [ASUS Zenbook 14 OLED UM3402YAR Warm](./ASUS/ASUS%20Zenbook%2014%20OLED%20UM3402YAR/ASUS%20Zenbook%2014%20OLED%20UM3402YAR%20Warm.txt) by 1043:1683
+- [ASUS Zenbook 14 UM3406HA Balanced](./ASUS/ASUS%20Zenbook%2014%20UM3406HA/ASUS%20Zenbook%2014%20UM3406HA%20Balanced.txt) by 1043:1c03
+- [ASUS Zenbook 14 UM3406HA Detailed](./ASUS/ASUS%20Zenbook%2014%20UM3406HA/ASUS%20Zenbook%2014%20UM3406HA%20Detailed.txt) by 1043:1c03
+- [ASUS Zenbook 14 UM3406HA Warm](./ASUS/ASUS%20Zenbook%2014%20UM3406HA/ASUS%20Zenbook%2014%20UM3406HA%20Warm.txt) by 1043:1c03
+- [ASUS Zenbook 14 UX3405CA UX3405MA Balanced](./ASUS/ASUS%20Zenbook%2014%20UX3405CA%20UX3405MA/ASUS%20Zenbook%2014%20UX3405CA%20UX3405MA%20Balanced.txt) by 1043:1a63
+- [ASUS Zenbook 14 UX3405CA UX3405MA Detailed](./ASUS/ASUS%20Zenbook%2014%20UX3405CA%20UX3405MA/ASUS%20Zenbook%2014%20UX3405CA%20UX3405MA%20Detailed.txt) by 1043:1a63
+- [ASUS Zenbook 14 UX3405CA UX3405MA Warm](./ASUS/ASUS%20Zenbook%2014%20UX3405CA%20UX3405MA/ASUS%20Zenbook%2014%20UX3405CA%20UX3405MA%20Warm.txt) by 1043:1a63
+- [ASUS Zenbook 15 UM3504DA Balanced](./ASUS/ASUS%20Zenbook%2015%20UM3504DA/ASUS%20Zenbook%2015%20UM3504DA%20Balanced.txt) by 1043:18d3
+- [ASUS Zenbook 15 UM3504DA Detailed](./ASUS/ASUS%20Zenbook%2015%20UM3504DA/ASUS%20Zenbook%2015%20UM3504DA%20Detailed.txt) by 1043:18d3
+- [ASUS Zenbook 15 UM3504DA Warm](./ASUS/ASUS%20Zenbook%2015%20UM3504DA/ASUS%20Zenbook%2015%20UM3504DA%20Warm.txt) by 1043:18d3
+- [ASUS Zenbook Flip 13 UX363EA](./ASUS/ASUS%20Zenbook%20Flip%2013%20UX363EA/ASUS%20Zenbook%20Flip%2013%20UX363EA.txt) by 1043:135f
+- [ASUS Zenbook Flip 13 UX363EA (1362)](./ASUS/ASUS%20Zenbook%20Flip%2013%20UX363EA%20%281362%29/ASUS%20Zenbook%20Flip%2013%20UX363EA%20%281362%29.txt) by 1043:1362
+- [ASUS Zenbook Pro 16X OLED UX7602BZ Balanced](./ASUS/ASUS%20Zenbook%20Pro%2016X%20OLED%20UX7602BZ/ASUS%20Zenbook%20Pro%2016X%20OLED%20UX7602BZ%20Balanced.txt) by 1043:16f3
+- [ASUS Zenbook Pro 16X OLED UX7602BZ Detailed](./ASUS/ASUS%20Zenbook%20Pro%2016X%20OLED%20UX7602BZ/ASUS%20Zenbook%20Pro%2016X%20OLED%20UX7602BZ%20Detailed.txt) by 1043:16f3
+- [ASUS Zenbook Pro 16X OLED UX7602BZ Warm](./ASUS/ASUS%20Zenbook%20Pro%2016X%20OLED%20UX7602BZ/ASUS%20Zenbook%20Pro%2016X%20OLED%20UX7602BZ%20Warm.txt) by 1043:16f3
+- [Dell XPS 14 DA14260](./Dell/Dell%20XPS%2014%20DA14260/Dell%20XPS%2014%20DA14260.txt) by Dell
+- [Lenovo IdeaPad 3 15ALC6 Balanced](./Lenovo/Lenovo%20IdeaPad%203%2015ALC6/Lenovo%20IdeaPad%203%2015ALC6%20Balanced.txt) by 17aa:38bc
+- [Lenovo IdeaPad 3 15ALC6 Detailed](./Lenovo/Lenovo%20IdeaPad%203%2015ALC6/Lenovo%20IdeaPad%203%2015ALC6%20Detailed.txt) by 17aa:38bc
+- [Lenovo IdeaPad 3 15ALC6 Warm](./Lenovo/Lenovo%20IdeaPad%203%2015ALC6/Lenovo%20IdeaPad%203%2015ALC6%20Warm.txt) by 17aa:38bc
+- [Lenovo IdeaPad Pro 5 14AHP9 Balanced](./Lenovo/Lenovo%20IdeaPad%20Pro%205%2014AHP9/Lenovo%20IdeaPad%20Pro%205%2014AHP9%20Balanced.txt) by 17aa:38d0
+- [Lenovo IdeaPad Pro 5 14AHP9 Detailed](./Lenovo/Lenovo%20IdeaPad%20Pro%205%2014AHP9/Lenovo%20IdeaPad%20Pro%205%2014AHP9%20Detailed.txt) by 17aa:38d0
+- [Lenovo IdeaPad Pro 5 14AHP9 Warm](./Lenovo/Lenovo%20IdeaPad%20Pro%205%2014AHP9/Lenovo%20IdeaPad%20Pro%205%2014AHP9%20Warm.txt) by 17aa:38d0
+- [Lenovo IdeaPad Pro 5 14APH8 Balanced](./Lenovo/Lenovo%20IdeaPad%20Pro%205%2014APH8/Lenovo%20IdeaPad%20Pro%205%2014APH8%20Balanced.txt) by 17aa:38c5
+- [Lenovo IdeaPad Pro 5 14APH8 Detailed](./Lenovo/Lenovo%20IdeaPad%20Pro%205%2014APH8/Lenovo%20IdeaPad%20Pro%205%2014APH8%20Detailed.txt) by 17aa:38c5
+- [Lenovo IdeaPad Pro 5 14APH8 Warm](./Lenovo/Lenovo%20IdeaPad%20Pro%205%2014APH8/Lenovo%20IdeaPad%20Pro%205%2014APH8%20Warm.txt) by 17aa:38c5
+- [Lenovo IdeaPad Pro 5 14IMH9 Balanced](./Lenovo/Lenovo%20IdeaPad%20Pro%205%2014IMH9/Lenovo%20IdeaPad%20Pro%205%2014IMH9%20Balanced.txt) by 17aa:38ce
+- [Lenovo IdeaPad Pro 5 14IMH9 Detailed](./Lenovo/Lenovo%20IdeaPad%20Pro%205%2014IMH9/Lenovo%20IdeaPad%20Pro%205%2014IMH9%20Detailed.txt) by 17aa:38ce
+- [Lenovo IdeaPad Pro 5 14IMH9 Warm](./Lenovo/Lenovo%20IdeaPad%20Pro%205%2014IMH9/Lenovo%20IdeaPad%20Pro%205%2014IMH9%20Warm.txt) by 17aa:38ce
+- [Lenovo IdeaPad Slim 3 16ARP10 Balanced](./Lenovo/Lenovo%20IdeaPad%20Slim%203%2016ARP10/Lenovo%20IdeaPad%20Slim%203%2016ARP10%20Balanced.txt) by 17aa:3f88
+- [Lenovo IdeaPad Slim 3 16ARP10 Detailed](./Lenovo/Lenovo%20IdeaPad%20Slim%203%2016ARP10/Lenovo%20IdeaPad%20Slim%203%2016ARP10%20Detailed.txt) by 17aa:3f88
+- [Lenovo IdeaPad Slim 3 16ARP10 Warm](./Lenovo/Lenovo%20IdeaPad%20Slim%203%2016ARP10/Lenovo%20IdeaPad%20Slim%203%2016ARP10%20Warm.txt) by 17aa:3f88
+- [Lenovo IdeaPad Slim 5 14ARP10 Balanced](./Lenovo/Lenovo%20IdeaPad%20Slim%205%2014ARP10/Lenovo%20IdeaPad%20Slim%205%2014ARP10%20Balanced.txt) by 17aa:3811
+- [Lenovo IdeaPad Slim 5 14ARP10 Detailed](./Lenovo/Lenovo%20IdeaPad%20Slim%205%2014ARP10/Lenovo%20IdeaPad%20Slim%205%2014ARP10%20Detailed.txt) by 17aa:3811
+- [Lenovo IdeaPad Slim 5 14ARP10 Warm](./Lenovo/Lenovo%20IdeaPad%20Slim%205%2014ARP10/Lenovo%20IdeaPad%20Slim%205%2014ARP10%20Warm.txt) by 17aa:3811
+- [Lenovo IdeaPad Slim 5 16IRH10 Balanced](./Lenovo/Lenovo%20IdeaPad%20Slim%205%2016IRH10/Lenovo%20IdeaPad%20Slim%205%2016IRH10%20Balanced.txt) by 17aa:3817
+- [Lenovo IdeaPad Slim 5 16IRH10 Detailed](./Lenovo/Lenovo%20IdeaPad%20Slim%205%2016IRH10/Lenovo%20IdeaPad%20Slim%205%2016IRH10%20Detailed.txt) by 17aa:3817
+- [Lenovo IdeaPad Slim 5 16IRH10 Warm](./Lenovo/Lenovo%20IdeaPad%20Slim%205%2016IRH10/Lenovo%20IdeaPad%20Slim%205%2016IRH10%20Warm.txt) by 17aa:3817
+- [Lenovo Legion Y540-15IRH Balanced](./Lenovo/Lenovo%20Legion%20Y540-15IRH/Lenovo%20Legion%20Y540-15IRH%20Balanced.txt) by 17aa:3810
+- [Lenovo Legion Y540-15IRH Detailed](./Lenovo/Lenovo%20Legion%20Y540-15IRH/Lenovo%20Legion%20Y540-15IRH%20Detailed.txt) by 17aa:3810
+- [Lenovo Legion Y540-15IRH Warm](./Lenovo/Lenovo%20Legion%20Y540-15IRH/Lenovo%20Legion%20Y540-15IRH%20Warm.txt) by 17aa:3810
+- [Lenovo Legion Y7000 2020 Balanced](./Lenovo/Lenovo%20Legion%20Y7000%202020/Lenovo%20Legion%20Y7000%202020%20Balanced.txt) by 17aa:3872
+- [Lenovo Legion Y7000 2020 Detailed](./Lenovo/Lenovo%20Legion%20Y7000%202020/Lenovo%20Legion%20Y7000%202020%20Detailed.txt) by 17aa:3872
+- [Lenovo Legion Y7000 2020 Warm](./Lenovo/Lenovo%20Legion%20Y7000%202020/Lenovo%20Legion%20Y7000%202020%20Warm.txt) by 17aa:3872
+- [Lenovo ThinkBook 16p G5 IRX Balanced](./Lenovo/Lenovo%20ThinkBook%2016p%20G5%20IRX/Lenovo%20ThinkBook%2016p%20G5%20IRX%20Balanced.txt) by 17aa:38f9
+- [Lenovo ThinkBook 16p G5 IRX Detailed](./Lenovo/Lenovo%20ThinkBook%2016p%20G5%20IRX/Lenovo%20ThinkBook%2016p%20G5%20IRX%20Detailed.txt) by 17aa:38f9
+- [Lenovo ThinkBook 16p G5 IRX Warm](./Lenovo/Lenovo%20ThinkBook%2016p%20G5%20IRX/Lenovo%20ThinkBook%2016p%20G5%20IRX%20Warm.txt) by 17aa:38f9
+- [Lenovo XiaoXinPro-13ARE 2020 Balanced](./Lenovo/Lenovo%20XiaoXinPro-13ARE%202020/Lenovo%20XiaoXinPro-13ARE%202020%20Balanced.txt) by 17aa:387f
+- [Lenovo XiaoXinPro-13ARE 2020 Detailed](./Lenovo/Lenovo%20XiaoXinPro-13ARE%202020/Lenovo%20XiaoXinPro-13ARE%202020%20Detailed.txt) by 17aa:387f
+- [Lenovo XiaoXinPro-13ARE 2020 Warm](./Lenovo/Lenovo%20XiaoXinPro-13ARE%202020/Lenovo%20XiaoXinPro-13ARE%202020%20Warm.txt) by 17aa:387f
+- [Lenovo Yoga 7 2-in-1 14AGP11 Balanced](./Lenovo/Lenovo%20Yoga%207%202-in-1%2014AGP11/Lenovo%20Yoga%207%202-in-1%2014AGP11%20Balanced.txt) by 17aa:3957
+- [Lenovo Yoga 7 2-in-1 14AGP11 Detailed](./Lenovo/Lenovo%20Yoga%207%202-in-1%2014AGP11/Lenovo%20Yoga%207%202-in-1%2014AGP11%20Detailed.txt) by 17aa:3957
+- [Lenovo Yoga 7 2-in-1 14AGP11 Warm](./Lenovo/Lenovo%20Yoga%207%202-in-1%2014AGP11/Lenovo%20Yoga%207%202-in-1%2014AGP11%20Warm.txt) by 17aa:3957
+- [Lenovo Yoga 7 2-in-1 14AHP9 Balanced](./Lenovo/Lenovo%20Yoga%207%202-in-1%2014AHP9/Lenovo%20Yoga%207%202-in-1%2014AHP9%20Balanced.txt) by 17aa:38ff
+- [Lenovo Yoga 7 2-in-1 14AHP9 Detailed](./Lenovo/Lenovo%20Yoga%207%202-in-1%2014AHP9/Lenovo%20Yoga%207%202-in-1%2014AHP9%20Detailed.txt) by 17aa:38ff
+- [Lenovo Yoga 7 2-in-1 14AHP9 Warm](./Lenovo/Lenovo%20Yoga%207%202-in-1%2014AHP9/Lenovo%20Yoga%207%202-in-1%2014AHP9%20Warm.txt) by 17aa:38ff
+- [Lenovo Yoga Pro 7 14APH8 Balanced](./Lenovo/Lenovo%20Yoga%20Pro%207%2014APH8/Lenovo%20Yoga%20Pro%207%2014APH8%20Balanced.txt) by 17aa:38c6
+- [Lenovo Yoga Pro 7 14APH8 Detailed](./Lenovo/Lenovo%20Yoga%20Pro%207%2014APH8/Lenovo%20Yoga%20Pro%207%2014APH8%20Detailed.txt) by 17aa:38c6
+- [Lenovo Yoga Pro 7 14APH8 Warm](./Lenovo/Lenovo%20Yoga%20Pro%207%2014APH8/Lenovo%20Yoga%20Pro%207%2014APH8%20Warm.txt) by 17aa:38c6
+- [Lenovo Yoga Pro 7 14ARP8 Balanced](./Lenovo/Lenovo%20Yoga%20Pro%207%2014ARP8/Lenovo%20Yoga%20Pro%207%2014ARP8%20Balanced.txt) by 17aa:38a0
+- [Lenovo Yoga Pro 7 14ARP8 Detailed](./Lenovo/Lenovo%20Yoga%20Pro%207%2014ARP8/Lenovo%20Yoga%20Pro%207%2014ARP8%20Detailed.txt) by 17aa:38a0
+- [Lenovo Yoga Pro 7 14ARP8 Warm](./Lenovo/Lenovo%20Yoga%20Pro%207%2014ARP8/Lenovo%20Yoga%20Pro%207%2014ARP8%20Warm.txt) by 17aa:38a0
+- [Lenovo Yoga Pro 7 14ASP9 Balanced](./Lenovo/Lenovo%20Yoga%20Pro%207%2014ASP9/Lenovo%20Yoga%20Pro%207%2014ASP9%20Balanced.txt) by 17aa:3903
+- [Lenovo Yoga Pro 7 14ASP9 Detailed](./Lenovo/Lenovo%20Yoga%20Pro%207%2014ASP9/Lenovo%20Yoga%20Pro%207%2014ASP9%20Detailed.txt) by 17aa:3903
+- [Lenovo Yoga Pro 7 14ASP9 Warm](./Lenovo/Lenovo%20Yoga%20Pro%207%2014ASP9/Lenovo%20Yoga%20Pro%207%2014ASP9%20Warm.txt) by 17aa:3903
+- [Lenovo Yoga Pro 7 14IMH9 Balanced](./Lenovo/Lenovo%20Yoga%20Pro%207%2014IMH9/Lenovo%20Yoga%20Pro%207%2014IMH9%20Balanced.txt) by 17aa:38cf
+- [Lenovo Yoga Pro 7 14IMH9 Detailed](./Lenovo/Lenovo%20Yoga%20Pro%207%2014IMH9/Lenovo%20Yoga%20Pro%207%2014IMH9%20Detailed.txt) by 17aa:38cf
+- [Lenovo Yoga Pro 7 14IMH9 Warm](./Lenovo/Lenovo%20Yoga%20Pro%207%2014IMH9/Lenovo%20Yoga%20Pro%207%2014IMH9%20Warm.txt) by 17aa:38cf
+- [Lenovo Yoga Pro 9i 14IRP8 Balanced](./Lenovo/Lenovo%20Yoga%20Pro%209i%2014IRP8/Lenovo%20Yoga%20Pro%209i%2014IRP8%20Balanced.txt) by 17aa:38be
+- [Lenovo Yoga Pro 9i 14IRP8 Detailed](./Lenovo/Lenovo%20Yoga%20Pro%209i%2014IRP8/Lenovo%20Yoga%20Pro%209i%2014IRP8%20Detailed.txt) by 17aa:38be
+- [Lenovo Yoga Pro 9i 14IRP8 Warm](./Lenovo/Lenovo%20Yoga%20Pro%209i%2014IRP8/Lenovo%20Yoga%20Pro%209i%2014IRP8%20Warm.txt) by 17aa:38be
+- [Lenovo Yoga Slim 7 14ARE05 Balanced](./Lenovo/Lenovo%20Yoga%20Slim%207%2014ARE05/Lenovo%20Yoga%20Slim%207%2014ARE05%20Balanced.txt) by 17aa:380d
+- [Lenovo Yoga Slim 7 14ARE05 Detailed](./Lenovo/Lenovo%20Yoga%20Slim%207%2014ARE05/Lenovo%20Yoga%20Slim%207%2014ARE05%20Detailed.txt) by 17aa:380d
+- [Lenovo Yoga Slim 7 14ARE05 Warm](./Lenovo/Lenovo%20Yoga%20Slim%207%2014ARE05/Lenovo%20Yoga%20Slim%207%2014ARE05%20Warm.txt) by 17aa:380d
+- [Lenovo Yoga Slim 7 14IMH9 Balanced](./Lenovo/Lenovo%20Yoga%20Slim%207%2014IMH9/Lenovo%20Yoga%20Slim%207%2014IMH9%20Balanced.txt) by 17aa:38d8
+- [Lenovo Yoga Slim 7 14IMH9 Detailed](./Lenovo/Lenovo%20Yoga%20Slim%207%2014IMH9/Lenovo%20Yoga%20Slim%207%2014IMH9%20Detailed.txt) by 17aa:38d8
+- [Lenovo Yoga Slim 7 14IMH9 Warm](./Lenovo/Lenovo%20Yoga%20Slim%207%2014IMH9/Lenovo%20Yoga%20Slim%207%2014IMH9%20Warm.txt) by 17aa:38d8
+- [Lenovo Yoga Slim 7 Pro 14ACH5 Balanced](./Lenovo/Lenovo%20Yoga%20Slim%207%20Pro%2014ACH5/Lenovo%20Yoga%20Slim%207%20Pro%2014ACH5%20Balanced.txt) by 17aa:384f
+- [Lenovo Yoga Slim 7 Pro 14ACH5 Detailed](./Lenovo/Lenovo%20Yoga%20Slim%207%20Pro%2014ACH5/Lenovo%20Yoga%20Slim%207%20Pro%2014ACH5%20Detailed.txt) by 17aa:384f
+- [Lenovo Yoga Slim 7 Pro 14ACH5 Warm](./Lenovo/Lenovo%20Yoga%20Slim%207%20Pro%2014ACH5/Lenovo%20Yoga%20Slim%207%20Pro%2014ACH5%20Warm.txt) by 17aa:384f
+- [Motorola Moto Book 60 14IRH10R Balanced](./Lenovo/Motorola%20Moto%20Book%2060%2014IRH10R/Motorola%20Moto%20Book%2060%2014IRH10R%20Balanced.txt) by 17aa:3830
+- [Motorola Moto Book 60 14IRH10R Detailed](./Lenovo/Motorola%20Moto%20Book%2060%2014IRH10R/Motorola%20Moto%20Book%2060%2014IRH10R%20Detailed.txt) by 17aa:3830
+- [Motorola Moto Book 60 14IRH10R Warm](./Lenovo/Motorola%20Moto%20Book%2060%2014IRH10R/Motorola%20Moto%20Book%2060%2014IRH10R%20Warm.txt) by 17aa:3830
+- [ThinkPad E14 Gen 2 AMD Balanced](./ThinkPad/ThinkPad%20E14%20Gen%202%20AMD/ThinkPad%20E14%20Gen%202%20AMD%20Balanced.txt) by 17aa:507f
+- [ThinkPad E14 Gen 2 AMD Detailed](./ThinkPad/ThinkPad%20E14%20Gen%202%20AMD/ThinkPad%20E14%20Gen%202%20AMD%20Detailed.txt) by 17aa:507f
+- [ThinkPad E14 Gen 2 AMD Warm](./ThinkPad/ThinkPad%20E14%20Gen%202%20AMD/ThinkPad%20E14%20Gen%202%20AMD%20Warm.txt) by 17aa:507f
+- [ThinkPad L14 Gen 6 AMD Balanced](./ThinkPad/ThinkPad%20L14%20Gen%206%20AMD/ThinkPad%20L14%20Gen%206%20AMD%20Balanced.txt) by 17aa:50ff
+- [ThinkPad L14 Gen 6 AMD Detailed](./ThinkPad/ThinkPad%20L14%20Gen%206%20AMD/ThinkPad%20L14%20Gen%206%20AMD%20Detailed.txt) by 17aa:50ff
+- [ThinkPad L14 Gen 6 AMD Warm](./ThinkPad/ThinkPad%20L14%20Gen%206%20AMD/ThinkPad%20L14%20Gen%206%20AMD%20Warm.txt) by 17aa:50ff
+- [ThinkPad L15 Gen 2 AMD Balanced](./ThinkPad/ThinkPad%20L15%20Gen%202%20AMD/ThinkPad%20L15%20Gen%202%20AMD%20Balanced.txt) by 17aa:5092
+- [ThinkPad L15 Gen 2 AMD Detailed](./ThinkPad/ThinkPad%20L15%20Gen%202%20AMD/ThinkPad%20L15%20Gen%202%20AMD%20Detailed.txt) by 17aa:5092
+- [ThinkPad L15 Gen 2 AMD Warm](./ThinkPad/ThinkPad%20L15%20Gen%202%20AMD/ThinkPad%20L15%20Gen%202%20AMD%20Warm.txt) by 17aa:5092
+- [ThinkPad P1 Gen 3 Balanced](./ThinkPad/ThinkPad%20P1%20Gen%203/ThinkPad%20P1%20Gen%203%20Balanced.txt) by 17aa:22c1
+- [ThinkPad P1 Gen 3 Detailed](./ThinkPad/ThinkPad%20P1%20Gen%203/ThinkPad%20P1%20Gen%203%20Detailed.txt) by 17aa:22c1
+- [ThinkPad P1 Gen 3 Warm](./ThinkPad/ThinkPad%20P1%20Gen%203/ThinkPad%20P1%20Gen%203%20Warm.txt) by 17aa:22c1
+- [ThinkPad T14 Gen 1 Balanced](./ThinkPad/ThinkPad%20T14%20Gen%201/ThinkPad%20T14%20Gen%201%20Balanced.txt) by 17aa:22b1
+- [ThinkPad T14 Gen 1 Detailed](./ThinkPad/ThinkPad%20T14%20Gen%201/ThinkPad%20T14%20Gen%201%20Detailed.txt) by 17aa:22b1
+- [ThinkPad T14 Gen 1 Warm](./ThinkPad/ThinkPad%20T14%20Gen%201/ThinkPad%20T14%20Gen%201%20Warm.txt) by 17aa:22b1
+- [ThinkPad T14 Gen 1 AMD Balanced](./ThinkPad/ThinkPad%20T14%20Gen%201%20AMD/ThinkPad%20T14%20Gen%201%20AMD%20Balanced.txt) by 17aa:5081
+- [ThinkPad T14 Gen 1 AMD Detailed](./ThinkPad/ThinkPad%20T14%20Gen%201%20AMD/ThinkPad%20T14%20Gen%201%20AMD%20Detailed.txt) by 17aa:5081
+- [ThinkPad T14 Gen 1 AMD Warm](./ThinkPad/ThinkPad%20T14%20Gen%201%20AMD/ThinkPad%20T14%20Gen%201%20AMD%20Warm.txt) by 17aa:5081
+- [ThinkPad T14 Gen 2 AMD Balanced](./ThinkPad/ThinkPad%20T14%20Gen%202%20AMD/ThinkPad%20T14%20Gen%202%20AMD%20Balanced.txt) by 17aa:5094
+- [ThinkPad T14 Gen 2 AMD Detailed](./ThinkPad/ThinkPad%20T14%20Gen%202%20AMD/ThinkPad%20T14%20Gen%202%20AMD%20Detailed.txt) by 17aa:5094
+- [ThinkPad T14 Gen 2 AMD Warm](./ThinkPad/ThinkPad%20T14%20Gen%202%20AMD/ThinkPad%20T14%20Gen%202%20AMD%20Warm.txt) by 17aa:5094
+- [ThinkPad T14 Gen 2 Intel Balanced](./ThinkPad/ThinkPad%20T14%20Gen%202%20Intel/ThinkPad%20T14%20Gen%202%20Intel%20Balanced.txt) by 17aa:22c9
+- [ThinkPad T14 Gen 2 Intel Detailed](./ThinkPad/ThinkPad%20T14%20Gen%202%20Intel/ThinkPad%20T14%20Gen%202%20Intel%20Detailed.txt) by 17aa:22c9
+- [ThinkPad T14 Gen 2 Intel Warm](./ThinkPad/ThinkPad%20T14%20Gen%202%20Intel/ThinkPad%20T14%20Gen%202%20Intel%20Warm.txt) by 17aa:22c9
+- [ThinkPad T14 Gen 3 Balanced](./ThinkPad/ThinkPad%20T14%20Gen%203/ThinkPad%20T14%20Gen%203%20Balanced.txt) by 17aa:22e8
+- [ThinkPad T14 Gen 3 Detailed](./ThinkPad/ThinkPad%20T14%20Gen%203/ThinkPad%20T14%20Gen%203%20Detailed.txt) by 17aa:22e8
+- [ThinkPad T14 Gen 3 Warm](./ThinkPad/ThinkPad%20T14%20Gen%203/ThinkPad%20T14%20Gen%203%20Warm.txt) by 17aa:22e8
+- [ThinkPad T14 Gen 5 Balanced](./ThinkPad/ThinkPad%20T14%20Gen%205/ThinkPad%20T14%20Gen%205%20Balanced.txt) by 17aa:50ee
+- [ThinkPad T14 Gen 5 Detailed](./ThinkPad/ThinkPad%20T14%20Gen%205/ThinkPad%20T14%20Gen%205%20Detailed.txt) by 17aa:50ee
+- [ThinkPad T14 Gen 5 Warm](./ThinkPad/ThinkPad%20T14%20Gen%205/ThinkPad%20T14%20Gen%205%20Warm.txt) by 17aa:50ee
+- [ThinkPad T14s Gen 2 AMD Balanced](./ThinkPad/ThinkPad%20T14s%20Gen%202%20AMD/ThinkPad%20T14s%20Gen%202%20AMD%20Balanced.txt) by 17aa:5096
+- [ThinkPad T14s Gen 2 AMD Detailed](./ThinkPad/ThinkPad%20T14s%20Gen%202%20AMD/ThinkPad%20T14s%20Gen%202%20AMD%20Detailed.txt) by 17aa:5096
+- [ThinkPad T14s Gen 2 AMD Warm](./ThinkPad/ThinkPad%20T14s%20Gen%202%20AMD/ThinkPad%20T14s%20Gen%202%20AMD%20Warm.txt) by 17aa:5096
+- [ThinkPad T14s Gen 3 Balanced](./ThinkPad/ThinkPad%20T14s%20Gen%203/ThinkPad%20T14s%20Gen%203%20Balanced.txt) by 17aa:22ee
+- [ThinkPad T14s Gen 3 Detailed](./ThinkPad/ThinkPad%20T14s%20Gen%203/ThinkPad%20T14s%20Gen%203%20Detailed.txt) by 17aa:22ee
+- [ThinkPad T14s Gen 3 Warm](./ThinkPad/ThinkPad%20T14s%20Gen%203/ThinkPad%20T14s%20Gen%203%20Warm.txt) by 17aa:22ee
+- [ThinkPad T14s Gen 6 AMD Balanced](./ThinkPad/ThinkPad%20T14s%20Gen%206%20AMD/ThinkPad%20T14s%20Gen%206%20AMD%20Balanced.txt) by 17aa:50f0
+- [ThinkPad T14s Gen 6 AMD Detailed](./ThinkPad/ThinkPad%20T14s%20Gen%206%20AMD/ThinkPad%20T14s%20Gen%206%20AMD%20Detailed.txt) by 17aa:50f0
+- [ThinkPad T14s Gen 6 AMD Warm](./ThinkPad/ThinkPad%20T14s%20Gen%206%20AMD/ThinkPad%20T14s%20Gen%206%20AMD%20Warm.txt) by 17aa:50f0
+- [ThinkPad T480 Balanced](./ThinkPad/ThinkPad%20T480/ThinkPad%20T480%20Balanced.txt) by 17aa:225d
+- [ThinkPad T480 Detailed](./ThinkPad/ThinkPad%20T480/ThinkPad%20T480%20Detailed.txt) by 17aa:225d
+- [ThinkPad T480 Warm](./ThinkPad/ThinkPad%20T480/ThinkPad%20T480%20Warm.txt) by 17aa:225d
+- [ThinkPad T490s Balanced](./ThinkPad/ThinkPad%20T490s/ThinkPad%20T490s%20Balanced.txt) by 17aa:2287
+- [ThinkPad T490s Detailed](./ThinkPad/ThinkPad%20T490s/ThinkPad%20T490s%20Detailed.txt) by 17aa:2287
+- [ThinkPad T490s Warm](./ThinkPad/ThinkPad%20T490s/ThinkPad%20T490s%20Warm.txt) by 17aa:2287
+- [ThinkPad X1 Carbon Gen 10 Balanced](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%2010/ThinkPad%20X1%20Carbon%20Gen%2010%20Balanced.txt) by 17aa:22e7
+- [ThinkPad X1 Carbon Gen 10 Detailed](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%2010/ThinkPad%20X1%20Carbon%20Gen%2010%20Detailed.txt) by 17aa:22e7
+- [ThinkPad X1 Carbon Gen 10 Warm](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%2010/ThinkPad%20X1%20Carbon%20Gen%2010%20Warm.txt) by 17aa:22e7
+- [ThinkPad X1 Carbon Gen 11 Balanced](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%2011/ThinkPad%20X1%20Carbon%20Gen%2011%20Balanced.txt) by 17aa:2315
+- [ThinkPad X1 Carbon Gen 11 Detailed](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%2011/ThinkPad%20X1%20Carbon%20Gen%2011%20Detailed.txt) by 17aa:2315
+- [ThinkPad X1 Carbon Gen 11 Warm](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%2011/ThinkPad%20X1%20Carbon%20Gen%2011%20Warm.txt) by 17aa:2315
+- [ThinkPad X1 Carbon Gen 7 Balanced](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%207/ThinkPad%20X1%20Carbon%20Gen%207%20Balanced.txt) by 17aa:2292
+- [ThinkPad X1 Carbon Gen 7 Detailed](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%207/ThinkPad%20X1%20Carbon%20Gen%207%20Detailed.txt) by 17aa:2292
+- [ThinkPad X1 Carbon Gen 7 Warm](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%207/ThinkPad%20X1%20Carbon%20Gen%207%20Warm.txt) by 17aa:2292
+- [ThinkPad X1 Carbon Gen 7 (2293) Balanced](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%207%20%282293%29/ThinkPad%20X1%20Carbon%20Gen%207%20%282293%29%20Balanced.txt) by 17aa:2293
+- [ThinkPad X1 Carbon Gen 7 (2293) Detailed](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%207%20%282293%29/ThinkPad%20X1%20Carbon%20Gen%207%20%282293%29%20Detailed.txt) by 17aa:2293
+- [ThinkPad X1 Carbon Gen 7 (2293) Warm](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%207%20%282293%29/ThinkPad%20X1%20Carbon%20Gen%207%20%282293%29%20Warm.txt) by 17aa:2293
+- [ThinkPad X1 Carbon Gen 8 Balanced](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%208/ThinkPad%20X1%20Carbon%20Gen%208%20Balanced.txt) by 17aa:22be
+- [ThinkPad X1 Carbon Gen 8 Detailed](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%208/ThinkPad%20X1%20Carbon%20Gen%208%20Detailed.txt) by 17aa:22be
+- [ThinkPad X1 Carbon Gen 8 Warm](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%208/ThinkPad%20X1%20Carbon%20Gen%208%20Warm.txt) by 17aa:22be
+- [ThinkPad X1 Carbon Gen 9 Balanced](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%209/ThinkPad%20X1%20Carbon%20Gen%209%20Balanced.txt) by 17aa:22d5
+- [ThinkPad X1 Carbon Gen 9 Detailed](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%209/ThinkPad%20X1%20Carbon%20Gen%209%20Detailed.txt) by 17aa:22d5
+- [ThinkPad X1 Carbon Gen 9 Warm](./ThinkPad/ThinkPad%20X1%20Carbon%20Gen%209/ThinkPad%20X1%20Carbon%20Gen%209%20Warm.txt) by 17aa:22d5
+- [ThinkPad X1 Extreme Gen 3 Balanced](./ThinkPad/ThinkPad%20X1%20Extreme%20Gen%203/ThinkPad%20X1%20Extreme%20Gen%203%20Balanced.txt) by 17aa:22c2
+- [ThinkPad X1 Extreme Gen 3 Detailed](./ThinkPad/ThinkPad%20X1%20Extreme%20Gen%203/ThinkPad%20X1%20Extreme%20Gen%203%20Detailed.txt) by 17aa:22c2
+- [ThinkPad X1 Extreme Gen 3 Warm](./ThinkPad/ThinkPad%20X1%20Extreme%20Gen%203/ThinkPad%20X1%20Extreme%20Gen%203%20Warm.txt) by 17aa:22c2
+- [ThinkPad X1 Yoga Gen 6 Balanced](./ThinkPad/ThinkPad%20X1%20Yoga%20Gen%206/ThinkPad%20X1%20Yoga%20Gen%206%20Balanced.txt) by 17aa:22d4
+- [ThinkPad X1 Yoga Gen 6 Detailed](./ThinkPad/ThinkPad%20X1%20Yoga%20Gen%206/ThinkPad%20X1%20Yoga%20Gen%206%20Detailed.txt) by 17aa:22d4
+- [ThinkPad X1 Yoga Gen 6 Warm](./ThinkPad/ThinkPad%20X1%20Yoga%20Gen%206/ThinkPad%20X1%20Yoga%20Gen%206%20Warm.txt) by 17aa:22d4
+- [ThinkPad X1 Yoga Gen 7 Balanced](./ThinkPad/ThinkPad%20X1%20Yoga%20Gen%207/ThinkPad%20X1%20Yoga%20Gen%207%20Balanced.txt) by 17aa:22e6
+- [ThinkPad X1 Yoga Gen 7 Detailed](./ThinkPad/ThinkPad%20X1%20Yoga%20Gen%207/ThinkPad%20X1%20Yoga%20Gen%207%20Detailed.txt) by 17aa:22e6
+- [ThinkPad X1 Yoga Gen 7 Warm](./ThinkPad/ThinkPad%20X1%20Yoga%20Gen%207/ThinkPad%20X1%20Yoga%20Gen%207%20Warm.txt) by 17aa:22e6
+- [ThinkPad X13 Gen 1 Balanced](./ThinkPad/ThinkPad%20X13%20Gen%201/ThinkPad%20X13%20Gen%201%20Balanced.txt) by 17aa:5082
+- [ThinkPad X13 Gen 1 Detailed](./ThinkPad/ThinkPad%20X13%20Gen%201/ThinkPad%20X13%20Gen%201%20Detailed.txt) by 17aa:5082
+- [ThinkPad X13 Gen 1 Warm](./ThinkPad/ThinkPad%20X13%20Gen%201/ThinkPad%20X13%20Gen%201%20Warm.txt) by 17aa:5082
+- [ThinkPad X13 Gen 2 Intel Balanced](./ThinkPad/ThinkPad%20X13%20Gen%202%20Intel/ThinkPad%20X13%20Gen%202%20Intel%20Balanced.txt) by 17aa:22cf
+- [ThinkPad X13 Gen 2 Intel Detailed](./ThinkPad/ThinkPad%20X13%20Gen%202%20Intel/ThinkPad%20X13%20Gen%202%20Intel%20Detailed.txt) by 17aa:22cf
+- [ThinkPad X13 Gen 2 Intel Warm](./ThinkPad/ThinkPad%20X13%20Gen%202%20Intel/ThinkPad%20X13%20Gen%202%20Intel%20Warm.txt) by 17aa:22cf
+- [ThinkPad X13 Gen 3 Balanced](./ThinkPad/ThinkPad%20X13%20Gen%203/ThinkPad%20X13%20Gen%203%20Balanced.txt) by 17aa:22ef
+- [ThinkPad X13 Gen 3 Detailed](./ThinkPad/ThinkPad%20X13%20Gen%203/ThinkPad%20X13%20Gen%203%20Detailed.txt) by 17aa:22ef
+- [ThinkPad X13 Gen 3 Warm](./ThinkPad/ThinkPad%20X13%20Gen%203/ThinkPad%20X13%20Gen%203%20Warm.txt) by 17aa:22ef
+- [ThinkPad X13 Yoga Gen 1 Balanced](./ThinkPad/ThinkPad%20X13%20Yoga%20Gen%201/ThinkPad%20X13%20Yoga%20Gen%201%20Balanced.txt) by 17aa:22ad
+- [ThinkPad X13 Yoga Gen 1 Detailed](./ThinkPad/ThinkPad%20X13%20Yoga%20Gen%201/ThinkPad%20X13%20Yoga%20Gen%201%20Detailed.txt) by 17aa:22ad
+- [ThinkPad X13 Yoga Gen 1 Warm](./ThinkPad/ThinkPad%20X13%20Yoga%20Gen%201/ThinkPad%20X13%20Yoga%20Gen%201%20Warm.txt) by 17aa:22ad
+- [ThinkPad X13 Yoga Gen 2 Balanced](./ThinkPad/ThinkPad%20X13%20Yoga%20Gen%202/ThinkPad%20X13%20Yoga%20Gen%202%20Balanced.txt) by 17aa:22d6
+- [ThinkPad X13 Yoga Gen 2 Detailed](./ThinkPad/ThinkPad%20X13%20Yoga%20Gen%202/ThinkPad%20X13%20Yoga%20Gen%202%20Detailed.txt) by 17aa:22d6
+- [ThinkPad X13 Yoga Gen 2 Warm](./ThinkPad/ThinkPad%20X13%20Yoga%20Gen%202/ThinkPad%20X13%20Yoga%20Gen%202%20Warm.txt) by 17aa:22d6
+- [ThinkPad X13 Yoga Gen 4 Balanced](./ThinkPad/ThinkPad%20X13%20Yoga%20Gen%204/ThinkPad%20X13%20Yoga%20Gen%204%20Balanced.txt) by 17aa:230d
+- [ThinkPad X13 Yoga Gen 4 Detailed](./ThinkPad/ThinkPad%20X13%20Yoga%20Gen%204/ThinkPad%20X13%20Yoga%20Gen%204%20Detailed.txt) by 17aa:230d
+- [ThinkPad X13 Yoga Gen 4 Warm](./ThinkPad/ThinkPad%20X13%20Yoga%20Gen%204/ThinkPad%20X13%20Yoga%20Gen%204%20Warm.txt) by 17aa:230d
+- [ThinkPad X280 Starting point](./ThinkPad/ThinkPad%20X280/ThinkPad%20X280%20Starting%20point.txt) by 17aa:2256
+- [ThinkPad X390 Balanced](./ThinkPad/ThinkPad%20X390/ThinkPad%20X390%20Balanced.txt) by 17aa:2288
+- [ThinkPad X390 Detailed](./ThinkPad/ThinkPad%20X390/ThinkPad%20X390%20Detailed.txt) by 17aa:2288
+- [ThinkPad X390 Warm](./ThinkPad/ThinkPad%20X390/ThinkPad%20X390%20Warm.txt) by 17aa:2288
+- [ThinkPad Z13 Gen 1 Balanced](./ThinkPad/ThinkPad%20Z13%20Gen%201/ThinkPad%20Z13%20Gen%201%20Balanced.txt) by 17aa:22f1
+- [ThinkPad Z13 Gen 1 Detailed](./ThinkPad/ThinkPad%20Z13%20Gen%201/ThinkPad%20Z13%20Gen%201%20Detailed.txt) by 17aa:22f1
+- [ThinkPad Z13 Gen 1 Warm](./ThinkPad/ThinkPad%20Z13%20Gen%201/ThinkPad%20Z13%20Gen%201%20Warm.txt) by 17aa:22f1

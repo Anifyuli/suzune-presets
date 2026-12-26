@@ -1,0 +1,18 @@
+# suzune-note: Laptop speakers, ASUS's DTS tuning for music
+Preamp: -7.4 dB
+Filter 1: ON LSC Fc 104.4 Hz Gain -12 dB Q 0.7
+Filter 2: ON HSC Fc 5371.9 Hz Gain 4.47 dB Q 0.7
+Filter 3: ON PK Fc 29.6 Hz Gain -12.74 dB Q 0.371
+Filter 4: ON PK Fc 186.9 Hz Gain 9.65 dB Q 0.664
+Filter 5: ON PK Fc 1268.4 Hz Gain -4.98 dB Q 0.794
+Filter 6: ON PK Fc 1931.8 Hz Gain 5.75 dB Q 1.016
+Filter 7: ON PK Fc 511.2 Hz Gain -3.48 dB Q 2.882
+Filter 8: ON PK Fc 16065.1 Hz Gain 2.94 dB Q 0.999
+Filter 9: ON PK Fc 67.9 Hz Gain 1.56 dB Q 1.38
+Filter 10: ON PK Fc 212.9 Hz Gain -2.72 dB Q 1.499
+Filter 11: ON PK Fc 27.6 Hz Gain 1.43 dB Q 1.771
+Filter 12: ON PK Fc 3312.8 Hz Gain -2.36 dB Q 1.281
+Filter 13: ON PK Fc 1229.1 Hz Gain -1.81 dB Q 3.551
+Filter 14: ON PK Fc 41.5 Hz Gain -1.12 dB Q 4.412
+Filter 15: ON PK Fc 147.7 Hz Gain 1.45 dB Q 3.438
+Filter 16: ON PK Fc 809.9 Hz Gain -0.88 dB Q 6.136

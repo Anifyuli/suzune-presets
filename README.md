@@ -1,10 +1,12 @@
 # Suzune presets
 
-Speaker presets for laptops, ready for [Suzune Simpletune](https://github.com/Anifyuli/suzune). 65 laptops from ASUS, Dell and Lenovo so far.
+Speaker presets for laptops, ready for [Suzune Simpletune](https://github.com/Anifyuli/suzune). 67 laptops from ASUS, Dell and Lenovo so far.
 
 They are plain Equalizer APO / AutoEQ text files, so other equalizers that read those can use them too.
 
 ## Use one
+
+**In Suzune 0.5.0 or newer:** open **Presets → Laptop speakers**. Your laptop is recognized; pick a preset and it plays. Or by hand:
 
 1. Find your laptop below and download a preset. **Balanced** is the one to try first; **Detailed** brings out voices, **Warm** softens the treble.
 2. Unplug your headphones, so the preset goes to the speakers.
@@ -105,6 +107,8 @@ grep -h "Subsystem Id" /proc/asound/card*/codec*
 | [ASUS Zenbook 14 UM3406HA](ASUS/ASUS%20Zenbook%2014%20UM3406HA) | `1043:1c03` | [owner report](https://github.com/antoinecellerier/speaker-tuning-to-easyeffects/issues/134) |
 | [ASUS Zenbook 14 UX3405CA UX3405MA](ASUS/ASUS%20Zenbook%2014%20UX3405CA%20UX3405MA) | `1043:1a63` | [owner report](https://github.com/antoinecellerier/speaker-tuning-to-easyeffects/issues/19) |
 | [ASUS Zenbook 15 UM3504DA](ASUS/ASUS%20Zenbook%2015%20UM3504DA) | `1043:18d3` | [owner report](https://github.com/antoinecellerier/speaker-tuning-to-easyeffects/issues/161) |
+| [ASUS Zenbook Flip 13 UX363EA](ASUS/ASUS%20Zenbook%20Flip%2013%20UX363EA) (also sold as BX363EA and UXF3000EA) | `1043:135f` | Realtek driver and driver listings |
+| [ASUS Zenbook Flip 13 UX363EA (1362)](ASUS/ASUS%20Zenbook%20Flip%2013%20UX363EA%20%281362%29) (listed as UX363EA_UX371EA) | `1043:1362` | driver listing |
 | [ASUS Zenbook Pro 16X OLED UX7602BZ](ASUS/ASUS%20Zenbook%20Pro%2016X%20OLED%20UX7602BZ) | `1043:16f3` | [owner report](https://github.com/antoinecellerier/speaker-tuning-to-easyeffects/issues/117) |
 
 ### Dell
@@ -116,10 +120,11 @@ grep -h "Subsystem Id" /proc/asound/card*/codec*
 ## Where they come from
 
 - **ThinkPad, Lenovo and ASUS:** calculated from the speaker tuning in the laptop maker's own Windows audio driver, for that codec ID: its speaker correction, its speaker filters and the "music" profile's Balanced, Detailed or Warm curve. Suzune's curve fitting turned the result into filters. No driver files are in this repository.
+- **ASUS Zenbook Flip 13 UX363EA:** the same way, but from its DTS driver: the speaker equalizer of the music profile. There is one curve, so one preset. The older UX363JA uses ICEpower instead, so this isn't made for it.
 - **ThinkPad X280:** a guess, not a measurement. Lenovo's driver for it keeps the tuning in an encrypted file, so this is a gentle average of similar ThinkPads (X390, T480, T490s, X13 Gen 1, X13 Yoga Gen 1). Tune it by ear, and please send what you end up with.
 - **Dell XPS 14:** the tone curve of Spencer Bull's impulse response. The original also uses a bass enhancer and a compressor, which a preset can't hold.
 
-**What they can't do:** Dolby on Windows also compresses and limits. These presets only set the tone, so they won't sound exactly the same. Where the left and right speaker have different corrections, the preset uses the average.
+**What they can't do:** Dolby and DTS on Windows also compress, limit or widen the sound. These presets only set the tone, so they won't sound exactly the same. Where the left and right speaker have different corrections, the preset uses the average.
 
 **Tested by ear:** only the ThinkPad L15 Gen 2 AMD so far. The others are checked by calculation.
 
@@ -133,8 +138,8 @@ Tuned your own? Open a pull request or an issue with:
 - your laptop's model and codec ID
 - how you made it: by ear, measured, or converted from something (with its license)
 
-`python3 check.py` checks that every file can be read and won't clip.
+`python3 check.py` checks that every file can be read and won't clip, and rewrites `INDEX.md`, the list Suzune searches.
 
 ## License
 
-[MIT](LICENSE). Not made or endorsed by ASUS, Dell, Dolby or Lenovo; the names belong to their owners.
+[MIT](LICENSE). Not made or endorsed by ASUS, Dell, Dolby, DTS or Lenovo; the names belong to their owners.
