@@ -1,0 +1,18 @@
+# suzune-note: Laptop speakers, ASUS's Dolby tuning: warmer and softer
+Preamp: -5.4 dB
+Filter 1: ON LSC Fc 58.5 Hz Gain -11.88 dB Q 0.7
+Filter 2: ON HSC Fc 12939.5 Hz Gain -10.66 dB Q 0.7
+Filter 3: ON PK Fc 20 Hz Gain -12.19 dB Q 0.992
+Filter 4: ON PK Fc 1021.6 Hz Gain -8.93 dB Q 2.54
+Filter 5: ON PK Fc 3834.6 Hz Gain 7.34 dB Q 0.588
+Filter 6: ON PK Fc 151.2 Hz Gain 3.83 dB Q 0.508
+Filter 7: ON PK Fc 462.5 Hz Gain -4.78 dB Q 2.646
+Filter 8: ON PK Fc 1618.4 Hz Gain 3.06 dB Q 3.426
+Filter 9: ON PK Fc 652.6 Hz Gain 3.09 dB Q 3.962
+Filter 10: ON PK Fc 8770.5 Hz Gain 1.93 dB Q 3.114
+Filter 11: ON PK Fc 6189.1 Hz Gain -4.8 dB Q 3.649
+Filter 12: ON PK Fc 2168.2 Hz Gain -4.81 dB Q 2.49
+Filter 13: ON PK Fc 10161.8 Hz Gain -2.94 dB Q 2.416
+Filter 14: ON PK Fc 218.7 Hz Gain -1.28 dB Q 2.035
+Filter 15: ON PK Fc 3961.6 Hz Gain -1.67 dB Q 3.394
+Filter 16: ON PK Fc 323 Hz Gain 0.96 dB Q 4.991

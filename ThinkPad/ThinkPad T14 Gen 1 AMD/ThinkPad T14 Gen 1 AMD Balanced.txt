@@ -1,0 +1,15 @@
+# suzune-note: Laptop speakers, Lenovo's Dolby tuning: even
+Preamp: -5.7 dB
+Filter 1: ON LSC Fc 70.4 Hz Gain -2.7 dB Q 0.7
+Filter 2: ON HSC Fc 1906 Hz Gain 0.8 dB Q 0.7
+Filter 3: ON PK Fc 885.1 Hz Gain -10.31 dB Q 1.062
+Filter 4: ON PK Fc 242.8 Hz Gain 6.3 dB Q 0.564
+Filter 5: ON PK Fc 19980 Hz Gain -2.66 dB Q 0.505
+Filter 6: ON PK Fc 2194.2 Hz Gain 2.71 dB Q 1.681
+Filter 7: ON PK Fc 8855.3 Hz Gain 1.67 dB Q 2.006
+Filter 8: ON PK Fc 2960.2 Hz Gain -1.48 dB Q 2.941
+Filter 9: ON PK Fc 4648.5 Hz Gain -1.28 dB Q 3.494
+Filter 10: ON PK Fc 46.2 Hz Gain -0.91 dB Q 1.677
+Filter 11: ON PK Fc 324.8 Hz Gain -0.9 dB Q 1.783
+Filter 12: ON PK Fc 235.2 Hz Gain 0.56 dB Q 5.651
+Filter 13: ON PK Fc 5929.8 Hz Gain 0.95 dB Q 2.852
