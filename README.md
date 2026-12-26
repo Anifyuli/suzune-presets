@@ -1,6 +1,6 @@
 # Suzune presets
 
-Speaker presets for laptops, ready for [Suzune Simpletune](https://github.com/Anifyuli/suzune). 67 laptops from ASUS, Dell and Lenovo so far.
+Speaker presets for laptops, ready for [Suzune Simpletune](https://github.com/Anifyuli/suzune). 69 laptops from ASUS, Dell and Lenovo so far.
 
 They are plain Equalizer APO / AutoEQ text files, so other equalizers that read those can use them too.
 
@@ -73,6 +73,8 @@ grep -h "Subsystem Id" /proc/asound/card*/codec*
 | Laptop | Codec ID | Model matched by |
 |---|---|---|
 | [Lenovo IdeaPad 3 15ALC6](Lenovo/Lenovo%20IdeaPad%203%2015ALC6) | `17aa:38bc` | [owner report](https://github.com/antoinecellerier/speaker-tuning-to-easyeffects/issues/103) |
+| [Lenovo IdeaPad 500S-13ISK](Lenovo/Lenovo%20IdeaPad%20500S-13ISK) | `17aa:3830` | Lenovo's driver and a driver listing |
+| [Lenovo IdeaPad 500S-14ISK](Lenovo/Lenovo%20IdeaPad%20500S-14ISK) | `17aa:381f` | Lenovo's driver and a driver listing |
 | [Lenovo IdeaPad Pro 5 14AHP9](Lenovo/Lenovo%20IdeaPad%20Pro%205%2014AHP9) | `17aa:38d0` | [owner report](https://github.com/antoinecellerier/speaker-tuning-to-easyeffects/issues/18) |
 | [Lenovo IdeaPad Pro 5 14APH8](Lenovo/Lenovo%20IdeaPad%20Pro%205%2014APH8) | `17aa:38c5` | [owner report](https://github.com/antoinecellerier/speaker-tuning-to-easyeffects/issues/33) |
 | [Lenovo IdeaPad Pro 5 14IMH9](Lenovo/Lenovo%20IdeaPad%20Pro%205%2014IMH9) | `17aa:38ce` | [owner report](https://github.com/antoinecellerier/speaker-tuning-to-easyeffects/issues/36) |
@@ -121,6 +123,7 @@ grep -h "Subsystem Id" /proc/asound/card*/codec*
 
 - **ThinkPad, Lenovo and ASUS:** calculated from the speaker tuning in the laptop maker's own Windows audio driver, for that codec ID: its speaker correction, its speaker filters and the "music" profile's Balanced, Detailed or Warm curve. Suzune's curve fitting turned the result into filters. No driver files are in this repository.
 - **ASUS Zenbook Flip 13 UX363EA:** the same way, but from its DTS driver: the speaker equalizer of the music profile. There is one curve, so one preset. The older UX363JA uses ICEpower instead, so this isn't made for it.
+- **Lenovo IdeaPad 500S-13ISK and 500S-14ISK:** the same way, but their older Dolby (2015) has only the speaker correction, so there is one preset each. It lifts the low mids and treble a lot, and on Windows a limiter keeps that in check: start at a low volume. Other laptops can share these codec IDs (the Moto Book 60 is also `17aa:3830`), so go by the model name.
 - **ThinkPad X280:** a guess, not a measurement. Lenovo's driver for it keeps the tuning in an encrypted file, so this is a gentle average of similar ThinkPads (X390, T480, T490s, X13 Gen 1, X13 Yoga Gen 1). Tune it by ear, and please send what you end up with.
 - **Dell XPS 14:** the tone curve of Spencer Bull's impulse response. The original also uses a bass enhancer and a compressor, which a preset can't hold.
 

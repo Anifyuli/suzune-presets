@@ -33,6 +33,8 @@ Written by check.py; Suzune searches this list.
 - [Lenovo IdeaPad 3 15ALC6 Balanced](./Lenovo/Lenovo%20IdeaPad%203%2015ALC6/Lenovo%20IdeaPad%203%2015ALC6%20Balanced.txt) by 17aa:38bc
 - [Lenovo IdeaPad 3 15ALC6 Detailed](./Lenovo/Lenovo%20IdeaPad%203%2015ALC6/Lenovo%20IdeaPad%203%2015ALC6%20Detailed.txt) by 17aa:38bc
 - [Lenovo IdeaPad 3 15ALC6 Warm](./Lenovo/Lenovo%20IdeaPad%203%2015ALC6/Lenovo%20IdeaPad%203%2015ALC6%20Warm.txt) by 17aa:38bc
+- [Lenovo IdeaPad 500S-13ISK](./Lenovo/Lenovo%20IdeaPad%20500S-13ISK/Lenovo%20IdeaPad%20500S-13ISK.txt) by 17aa:3830
+- [Lenovo IdeaPad 500S-14ISK](./Lenovo/Lenovo%20IdeaPad%20500S-14ISK/Lenovo%20IdeaPad%20500S-14ISK.txt) by 17aa:381f
 - [Lenovo IdeaPad Pro 5 14AHP9 Balanced](./Lenovo/Lenovo%20IdeaPad%20Pro%205%2014AHP9/Lenovo%20IdeaPad%20Pro%205%2014AHP9%20Balanced.txt) by 17aa:38d0
 - [Lenovo IdeaPad Pro 5 14AHP9 Detailed](./Lenovo/Lenovo%20IdeaPad%20Pro%205%2014AHP9/Lenovo%20IdeaPad%20Pro%205%2014AHP9%20Detailed.txt) by 17aa:38d0
 - [Lenovo IdeaPad Pro 5 14AHP9 Warm](./Lenovo/Lenovo%20IdeaPad%20Pro%205%2014AHP9/Lenovo%20IdeaPad%20Pro%205%2014AHP9%20Warm.txt) by 17aa:38d0
