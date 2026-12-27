@@ -192,6 +192,9 @@ Written by check.py; Suzune searches this list.
 - [ThinkPad X390 Balanced](./ThinkPad/ThinkPad%20X390/ThinkPad%20X390%20Balanced.txt) by 17aa:2288
 - [ThinkPad X390 Detailed](./ThinkPad/ThinkPad%20X390/ThinkPad%20X390%20Detailed.txt) by 17aa:2288
 - [ThinkPad X390 Warm](./ThinkPad/ThinkPad%20X390/ThinkPad%20X390%20Warm.txt) by 17aa:2288
+- [ThinkPad X390 Yoga Balanced](./ThinkPad/ThinkPad%20X390%20Yoga/ThinkPad%20X390%20Yoga%20Balanced.txt) by 17aa:2294
+- [ThinkPad X390 Yoga Detailed](./ThinkPad/ThinkPad%20X390%20Yoga/ThinkPad%20X390%20Yoga%20Detailed.txt) by 17aa:2294
+- [ThinkPad X390 Yoga Warm](./ThinkPad/ThinkPad%20X390%20Yoga/ThinkPad%20X390%20Yoga%20Warm.txt) by 17aa:2294
 - [ThinkPad Z13 Gen 1 Balanced](./ThinkPad/ThinkPad%20Z13%20Gen%201/ThinkPad%20Z13%20Gen%201%20Balanced.txt) by 17aa:22f1
 - [ThinkPad Z13 Gen 1 Detailed](./ThinkPad/ThinkPad%20Z13%20Gen%201/ThinkPad%20Z13%20Gen%201%20Detailed.txt) by 17aa:22f1
 - [ThinkPad Z13 Gen 1 Warm](./ThinkPad/ThinkPad%20Z13%20Gen%201/ThinkPad%20Z13%20Gen%201%20Warm.txt) by 17aa:22f1

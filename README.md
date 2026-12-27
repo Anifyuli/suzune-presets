@@ -1,6 +1,6 @@
 # Suzune presets
 
-Speaker presets for laptops, ready for [Suzune Simpletune](https://github.com/Anifyuli/suzune). 69 laptops from ASUS, Dell and Lenovo so far.
+Speaker presets for laptops, ready for [Suzune Simpletune](https://github.com/Anifyuli/suzune). 70 laptops from ASUS, Dell and Lenovo so far.
 
 They are plain Equalizer APO / AutoEQ text files, so other equalizers that read those can use them too.
 
@@ -66,6 +66,7 @@ grep -h "Subsystem Id" /proc/asound/card*/codec*
 | [ThinkPad X13 Yoga Gen 4](ThinkPad/ThinkPad%20X13%20Yoga%20Gen%204) | `17aa:230d` | [owner report](https://github.com/antoinecellerier/speaker-tuning-to-easyeffects/issues/97) |
 | [ThinkPad X280](ThinkPad/ThinkPad%20X280) (starting point) | `17aa:2256` | coreboot source |
 | [ThinkPad X390](ThinkPad/ThinkPad%20X390) | `17aa:2288` | Linux or coreboot source |
+| [ThinkPad X390 Yoga](ThinkPad/ThinkPad%20X390%20Yoga) | `17aa:2294` | [Ubuntu certification](https://ubuntu.com/certified/201905-27059/18.04%20LTS) and a driver listing |
 | [ThinkPad Z13 Gen 1](ThinkPad/ThinkPad%20Z13%20Gen%201) | `17aa:22f1` | [owner report](https://github.com/antoinecellerier/speaker-tuning-to-easyeffects/issues/115) |
 
 ### Other Lenovo
